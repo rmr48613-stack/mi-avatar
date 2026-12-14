@@ -71,33 +71,61 @@ radial-gradient(ellipse 38% 30% at 78% 88%,#020a2a 20%,#061a69 50%,transparent 7
 <button class="home" id="home" aria-label="Cerrar todas las ventanas y volver al escritorio" title="Cerrar todo y volver al escritorio">🏠<small>Cerrar todo</small></button>
 <div class="dog-runner" id="dogRunner" role="button" tabindex="0" aria-label="Perrito interactivo. Pulsa para acariciarlo">
  <div class="bubble" id="bubble">¡Guau! 🐾</div>
- <svg class="dog" viewBox="0 0 160 160" aria-hidden="true">
-  <defs>
-   <linearGradient id="coat" x2="0" y2="1"><stop stop-color="#fff" /><stop offset="1" stop-color="#e9edf2"/></linearGradient>
-   <linearGradient id="earBlack" x2="1" y2="1"><stop stop-color="#30313a"/><stop offset="1" stop-color="#11131a"/></linearGradient>
-   <linearGradient id="nose" x2="0" y2="1"><stop stop-color="#42414a"/><stop offset="1" stop-color="#171820"/></linearGradient>
-  </defs>
-  <ellipse cx="81" cy="146" rx="49" ry="7" fill="#07101d" opacity=".2"/>
-  <path class="tail" d="M119 92 Q142 86 145 61 Q153 76 145 94 Q137 106 123 105Z" fill="url(#coat)" stroke="#c8cdd5" stroke-width="2"/>
-  <path d="M140 73 Q148 69 148 81 Q144 88 139 87Z" fill="#252630"/>
-  <ellipse cx="82" cy="105" rx="45" ry="31" fill="url(#coat)" stroke="#d9dfe7" stroke-width="1.5"/>
-  <path d="M51 91 Q59 82 66 92 Q68 102 58 107 Q49 104 51 91Z M85 105 Q91 96 99 103 Q104 114 94 119 Q85 117 85 105Z M108 87 Q116 81 120 91 Q120 99 111 101Z" fill="#252630"/>
-  <g class="leg back"><path d="M48 116 Q45 130 48 141 Q50 148 62 147 Q69 145 65 138 L65 116Z" fill="url(#coat)" stroke="#d9dfe7" stroke-width="1.4"/><ellipse cx="57" cy="144" rx="12" ry="5.5" fill="#fff"/><path d="M52 136 Q58 130 64 137" fill="none" stroke="#252630" stroke-width="4" stroke-linecap="round"/></g>
-  <g class="leg"><path d="M103 116 Q101 130 103 141 Q105 148 117 147 Q125 145 120 137 L120 114Z" fill="url(#coat)" stroke="#d9dfe7" stroke-width="1.4"/><ellipse cx="113" cy="144" rx="12" ry="5.5" fill="#fff"/><circle cx="111" cy="133" r="4" fill="#252630"/></g>
-  <path d="M47 75 Q30 55 39 39 Q45 27 57 41 Q66 55 61 80Z" fill="url(#earBlack)" stroke="#171820" stroke-width="2" class="ear"/>
-  <path d="M99 72 Q103 44 122 39 Q139 40 135 60 Q131 82 111 88Z" fill="url(#earBlack)" stroke="#171820" stroke-width="2" class="ear"/>
-  <path d="M51 58 Q57 39 80 38 Q106 35 119 57 Q126 73 113 91 Q101 107 79 105 Q56 103 46 84 Q42 70 51 58Z" fill="url(#coat)" stroke="#d4dae3" stroke-width="1.5"/>
-  <path d="M48 58 Q56 44 67 44 Q73 48 69 60 Q62 72 49 69Z" fill="#252630"/>
-  <path d="M101 43 Q116 41 121 55 Q123 66 112 73 Q102 77 98 65Z" fill="#252630"/>
-  <ellipse cx="68" cy="75" rx="5" ry="6.5" fill="#171820"/><ellipse cx="103" cy="75" rx="5" ry="6.5" fill="#171820"/>
-  <circle cx="69.5" cy="73" r="1.8" fill="#fff"/><circle cx="104.5" cy="73" r="1.8" fill="#fff"/>
-  <ellipse cx="85" cy="89" rx="22" ry="16" fill="#fff" stroke="#e1e5eb" stroke-width="1"/>
-  <ellipse cx="85" cy="84" rx="7.5" ry="5.5" fill="url(#nose)"/>
-  <path d="M85 89 Q83 98 75 97 M85 89 Q88 98 96 96" fill="none" stroke="#6d6268" stroke-width="2" stroke-linecap="round"/>
-  <path d="M76 100 Q85 105 94 99" fill="none" stroke="#d98c9a" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="118" cy="107" r="5" fill="#252630"/>
-  <path d="M42 108 Q34 116 42 124" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
- </svg>
+ <svg class="dog" viewBox="0 0 220 200" aria-hidden="true">
+<defs>
+ <linearGradient id="puppyFur" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset=".58" stop-color="#f7f7f5"/><stop offset="1" stop-color="#d9dce2"/></linearGradient>
+ <linearGradient id="puppyEar" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35343b"/><stop offset="1" stop-color="#090b12"/></linearGradient>
+ <radialGradient id="puppyEye"><stop offset=".58" stop-color="#241d1d"/><stop offset=".76" stop-color="#754b38"/><stop offset="1" stop-color="#17151a"/></radialGradient>
+ <linearGradient id="puppyNose" x2="0" y2="1"><stop stop-color="#56545a"/><stop offset="1" stop-color="#11131a"/></linearGradient>
+ <linearGradient id="puppyTongue" x2="0" y2="1"><stop stop-color="#ff9a9d"/><stop offset="1" stop-color="#ed5367"/></linearGradient>
+ <linearGradient id="puppyCollar" x2="0" y2="1"><stop stop-color="#ff575d"/><stop offset="1" stop-color="#9f102b"/></linearGradient>
+</defs>
+<ellipse cx="111" cy="188" rx="77" ry="8" fill="#050b18" opacity=".28"/>
+<!-- tail -->
+<path class="tail" d="M157 119 Q194 112 199 75 Q216 96 204 127 Q190 148 164 143Z" fill="url(#puppyFur)" stroke="#cbd0d8" stroke-width="2"/>
+<path d="M190 91 Q205 84 207 101 Q203 116 191 119 Q181 113 190 91Z" fill="#20212a"/>
+<!-- back and body -->
+<path d="M49 116 Q39 105 27 123 Q13 148 34 169 Q49 181 75 167 L164 165 Q186 155 178 127 Q165 101 139 105Z" fill="url(#puppyFur)" stroke="#d4d8df" stroke-width="2"/>
+<g fill="#20212a">
+ <ellipse cx="52" cy="130" rx="9" ry="13" transform="rotate(24 52 130)"/><ellipse cx="80" cy="146" rx="7" ry="10"/><ellipse cx="139" cy="129" rx="8" ry="12" transform="rotate(-20 139 129)"/><ellipse cx="164" cy="147" rx="7" ry="9"/><ellipse cx="107" cy="160" rx="8" ry="6"/>
+</g>
+<!-- paws -->
+<path d="M37 151 Q20 153 17 173 Q17 188 44 188 L78 188 Q88 180 77 169 L65 153Z" fill="url(#puppyFur)" stroke="#d1d5dd" stroke-width="2"/>
+<path d="M108 155 Q94 163 93 181 Q94 193 124 193 L154 190 Q164 183 152 170 L137 155Z" fill="url(#puppyFur)" stroke="#d1d5dd" stroke-width="2"/>
+<path d="M21 178 Q31 170 39 181 M43 180 Q52 170 60 181 M99 183 Q108 172 116 185 M126 184 Q137 172 145 184" fill="none" stroke="#c2c7d0" stroke-width="2" stroke-linecap="round"/>
+<!-- legs -->
+<path d="M57 122 Q46 143 57 163 Q65 176 81 166 L91 144Z" fill="url(#puppyFur)" stroke="#d5d9df" stroke-width="2"/>
+<path d="M137 123 Q151 140 148 162 Q145 177 130 170 L116 146Z" fill="url(#puppyFur)" stroke="#d5d9df" stroke-width="2"/>
+<!-- floppy ears -->
+<path class="ear" d="M54 68 Q23 36 17 68 Q9 108 41 125 Q58 128 65 99Z" fill="url(#puppyEar)" stroke="#171820" stroke-width="2"/>
+<path class="ear" d="M153 67 Q184 34 198 69 Q210 107 178 127 Q159 128 150 98Z" fill="url(#puppyEar)" stroke="#171820" stroke-width="2"/>
+<path d="M35 66 Q48 54 56 79 Q58 95 43 105 Q28 96 35 66Z" fill="#34343e" opacity=".75"/>
+<!-- oversized head -->
+<path d="M42 48 Q54 15 108 15 Q163 14 178 53 Q192 89 169 122 Q151 151 109 151 Q65 151 43 120 Q23 88 42 48Z" fill="url(#puppyFur)" stroke="#d8dce3" stroke-width="2"/>
+<!-- spots on crown and cheeks -->
+<g fill="#22232c">
+ <ellipse cx="79" cy="28" rx="8" ry="11" transform="rotate(24 79 28)"/><ellipse cx="133" cy="31" rx="7" ry="10"/><ellipse cx="155" cy="49" rx="9" ry="14" transform="rotate(-25 155 49)"/><ellipse cx="45" cy="76" rx="7" ry="12"/><ellipse cx="174" cy="91" rx="8" ry="12"/><ellipse cx="54" cy="112" rx="6" ry="9"/><ellipse cx="162" cy="115" rx="7" ry="10"/><circle cx="146" cy="88" r="4"/>
+</g>
+<!-- brows -->
+<path d="M65 65 Q79 54 92 62 M125 61 Q140 53 153 65" fill="none" stroke="#29252a" stroke-width="5" stroke-linecap="round"/>
+<!-- eyes -->
+<ellipse cx="78" cy="82" rx="19" ry="23" fill="#fff" stroke="#d0d2d8" stroke-width="2"/>
+<ellipse cx="140" cy="82" rx="19" ry="23" fill="#fff" stroke="#d0d2d8" stroke-width="2"/>
+<ellipse cx="80" cy="84" rx="14" ry="18" fill="url(#puppyEye)"/><ellipse cx="138" cy="84" rx="14" ry="18" fill="url(#puppyEye)"/>
+<ellipse cx="81" cy="84" rx="8" ry="12" fill="#090b11"/><ellipse cx="139" cy="84" rx="8" ry="12" fill="#090b11"/>
+<circle cx="75" cy="77" r="5" fill="#fff"/><circle cx="133" cy="77" r="5" fill="#fff"/><circle cx="86" cy="91" r="2.5" fill="#fff" opacity=".8"/><circle cx="144" cy="91" r="2.5" fill="#fff" opacity=".8"/>
+<!-- muzzle -->
+<ellipse cx="109" cy="112" rx="42" ry="29" fill="#fff" stroke="#e1e3e8" stroke-width="1.5"/>
+<ellipse cx="109" cy="101" rx="16" ry="12" fill="url(#puppyNose)"/>
+<path d="M102 98 Q109 94 116 98" fill="none" stroke="#85818a" stroke-width="2" stroke-linecap="round"/>
+<path d="M109 111 Q108 124 94 126 M109 111 Q112 124 126 126" fill="none" stroke="#5b4549" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M89 126 Q109 144 130 125 Q128 146 110 149 Q92 145 89 126Z" fill="#501d29"/>
+<path d="M105 133 Q109 129 114 133 Q122 147 111 158 Q102 151 105 133Z" fill="url(#puppyTongue)"/>
+<path d="M110 137 L111 151" stroke="#d94c63" stroke-width="1.5" opacity=".7"/>
+<!-- collar and tag -->
+<path d="M68 143 Q109 162 150 140 L155 151 Q111 176 64 155Z" fill="url(#puppyCollar)" stroke="#8c1830" stroke-width="2"/>
+<circle cx="111" cy="166" r="9" fill="#c6cbd2" stroke="#707783" stroke-width="2"/><circle cx="111" cy="166" r="5.5" fill="#353a45"/><circle cx="108" cy="163" r="1.5" fill="#fff"/>
+</svg>
 </div>
 <div class="dog-hint">🐾 Haz clic en el perrito para acariciarlo</div>
 <div class="taskbar" aria-label="Barra de tareas">
