@@ -26,7 +26,7 @@ radial-gradient(ellipse 38% 30% at 78% 88%,#020a2a 20%,#061a69 50%,transparent 7
 .desk-icon .emoji{font-size:42px;line-height:48px;height:49px;filter:drop-shadow(0 1px 1px #0005)}
 .home{position:fixed;z-index:20;right:8px;top:8px;width:34px;height:34px;border-radius:5px;border:1px solid #ffffff48;background:#ffffff20;color:white;font-size:17px;cursor:pointer;opacity:.03;transition:.2s}
 .home:hover{transform:none;background:#ffffff35;opacity:1}.home small{position:absolute;right:0;top:60px;white-space:nowrap;font-size:10px;background:#10182bcc;padding:5px 8px;border-radius:8px;opacity:0;transition:.2s}.home:hover small{opacity:1}
-.taskbar{display:none;position:fixed;z-index:30;bottom:13px;left:50%;transform:translateX(-50%);height:58px;padding:7px 12px;display:flex;align-items:center;gap:9px;border:1px solid #ffffff38;border-radius:20px;background:#10182b99;backdrop-filter:blur(22px);box-shadow:0 12px 40px #0004}
+.taskbar{position:fixed;z-index:30;bottom:13px;left:50%;transform:translateX(-50%);height:58px;padding:7px 12px;display:flex;align-items:center;gap:9px;border:1px solid #ffffff38;border-radius:20px;background:#10182b99;backdrop-filter:blur(22px);box-shadow:0 12px 40px #0004}
 .task{width:42px;height:42px;border:0;border-radius:13px;background:transparent;font-size:23px;cursor:pointer;transition:.18s}.task:hover{background:#ffffff25;transform:translateY(-4px)}
 .clock{display:none;position:fixed;z-index:4;right:25px;bottom:27px;color:#f2f4ff;text-align:right;font-size:12px;text-shadow:0 2px 6px #0008}.clock strong{display:block;font-size:18px}
 .window{position:absolute;z-index:12;left:50%;top:48%;transform:translate(-50%,-50%);width:min(540px,calc(100vw - 34px));min-height:270px;border:1px solid #ffffff42;border-radius:18px;background:#121c30ed;backdrop-filter:blur(22px);box-shadow:0 25px 90px #0008;overflow:hidden;animation:appear .22s ease-out}
@@ -47,9 +47,9 @@ radial-gradient(ellipse 38% 30% at 78% 88%,#020a2a 20%,#061a69 50%,transparent 7
 .bubble{position:absolute;bottom:130px;left:25px;min-width:130px;max-width:220px;padding:9px 12px;border:1px solid #ffffff38;border-radius:14px;background:#10182beF;color:white;font-size:12px;text-align:center;box-shadow:0 8px 25px #0004;opacity:0;transform:translateY(8px);transition:.2s;pointer-events:none}
 .bubble.show{opacity:1;transform:translateY(0)}.dog-hint{display:none}
 .toast{position:fixed;z-index:40;left:50%;top:20px;transform:translate(-50%,-12px);padding:10px 15px;border:1px solid #ffffff35;border-radius:12px;background:#111a2bed;color:white;font-size:12px;opacity:0;transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:600px){.desktop{padding:16px 12px 80px}.icons{grid-template-columns:72px}.dog-runner{width:120px;height:120px;bottom:65px}.dog{width:120px;height:120px}.dog-hint{display:none}.clock{right:13px;bottom:82px}.home{right:13px;top:13px}.brand{right:80px;top:29px;font-size:10px}}
+@media(max-width:600px){.desktop{padding:0 3px 8px}.icons{grid-template-columns:repeat(4,76px);grid-auto-rows:100px;gap:0 8px}.desk-icon{width:76px}.dog-runner{width:108px;height:108px;left:auto;right:8px;bottom:8px}.dog{width:108px;height:108px}.home{right:5px;top:5px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:3s!important;transition:none!important}}
-</style>
+@media(min-width:601px){.taskbar{display:none!important}.clock{display:none!important}}\n</style>
 </head>
 <body>
 <div class="wallpaper"><div class="win-swirl"></div></div>
