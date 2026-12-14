@@ -6,27 +6,35 @@
 <style>
 :root{--glass:#101a2dcc;--line:#ffffff25;--ink:#f7f7ff;--soft:#c4cce0;--accent:#a78bfa}
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
-body{background:radial-gradient(ellipse at 50% 20%,#546b9d 0%,#293e67 38%,#111c35 78%,#0a1225 100%)}
-.wallpaper{position:fixed;inset:0;overflow:hidden;background:radial-gradient(ellipse at 50% 110%,#92a7c9 0%,#526c94 30%,transparent 65%)}
-.wallpaper:before{content:"";position:absolute;width:120vw;height:48vh;left:-10vw;bottom:54px;background:linear-gradient(160deg,#29435d,#162c43);clip-path:polygon(0 35%,12% 16%,26% 34%,42% 0,58% 33%,72% 12%,87% 36%,100% 15%,100% 100%,0 100%);opacity:.65}
-.wallpaper:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,#ffffff0a,transparent 40%,#08132655);pointer-events:none}
-.desktop{position:relative;z-index:1;height:100%;padding:22px 22px 82px}
-.brand{position:absolute;top:22px;right:94px;color:#e9edff;font-size:12px;letter-spacing:.17em;font-weight:800;text-shadow:0 2px 12px #0007}
-.icons{display:grid;grid-auto-flow:row;grid-template-columns:82px;gap:14px;width:90px}
-.desk-icon{border:1px solid transparent;background:transparent;color:white;border-radius:13px;padding:9px 4px;display:flex;flex-direction:column;align-items:center;gap:7px;font:inherit;font-size:12px;text-shadow:0 2px 5px #000b;cursor:pointer}
+body{background:#061329}
+.wallpaper{position:fixed;inset:0;overflow:hidden;background:radial-gradient(ellipse at 54% 48%,#071d45 0%,#06152f 62%,#020b1b 100%)}
+.wallpaper:before{display:none}
+.wallpaper:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 60% 45%,transparent 25%,#020b1b66 100%);pointer-events:none}
+.win-swirl{position:absolute;inset:-5%;background:
+radial-gradient(ellipse 34% 16% at 54% 20%,transparent 54%,#0875ff 56%,#053fe7 64%,transparent 67%),
+radial-gradient(ellipse 40% 21% at 52% 27%,transparent 55%,#167cff 57%,#0635d7 66%,transparent 69%),
+radial-gradient(ellipse 46% 26% at 50% 34%,transparent 55%,#0b64ff 57%,#0628bf 68%,transparent 71%),
+radial-gradient(ellipse 53% 32% at 49% 41%,transparent 55%,#158cff 57%,#052acb 68%,transparent 71%),
+radial-gradient(ellipse 58% 38% at 47% 48%,transparent 55%,#1479ff 57%,#041b91 68%,transparent 71%),
+radial-gradient(ellipse 60% 45% at 45% 58%,transparent 55%,#0870f4 57%,#020b55 69%,transparent 72%),
+radial-gradient(ellipse 38% 30% at 78% 88%,#020a2a 20%,#061a69 50%,transparent 72%);filter:saturate(1.3)}
+.desktop{position:relative;z-index:1;height:100%;padding:0 5px 10px}
+.brand{display:none}
+.icons{display:grid;grid-template-columns:repeat(6,82px);grid-auto-rows:102px;gap:0 16px;width:max-content}
+.desk-icon{width:82px;height:94px;border:1px solid transparent;background:transparent;color:white;border-radius:3px;padding:5px 2px 3px;display:flex;flex-direction:column;align-items:center;gap:3px;font-family:"Segoe UI",Arial,sans-serif;font-size:12px;line-height:15px;text-shadow:1px 1px 2px #000,0 1px 4px #000;cursor:pointer;justify-content:flex-start}
 .desk-icon:hover,.desk-icon:focus-visible{background:#ffffff20;border-color:#ffffff25;outline:none}
-.desk-icon .emoji{font-size:34px;filter:drop-shadow(0 5px 5px #0005)}
-.home{position:fixed;z-index:20;right:20px;top:17px;width:54px;height:54px;border-radius:18px;border:1px solid #ffffff48;background:#ffffff20;color:white;font-size:25px;cursor:pointer;backdrop-filter:blur(18px);box-shadow:0 8px 28px #0003;transition:.2s}
-.home:hover{transform:translateY(-2px) scale(1.04);background:#ffffff35}.home small{position:absolute;right:0;top:60px;white-space:nowrap;font-size:10px;background:#10182bcc;padding:5px 8px;border-radius:8px;opacity:0;transition:.2s}.home:hover small{opacity:1}
-.taskbar{position:fixed;z-index:30;bottom:13px;left:50%;transform:translateX(-50%);height:58px;padding:7px 12px;display:flex;align-items:center;gap:9px;border:1px solid #ffffff38;border-radius:20px;background:#10182b99;backdrop-filter:blur(22px);box-shadow:0 12px 40px #0004}
+.desk-icon .emoji{font-size:42px;line-height:48px;height:49px;filter:drop-shadow(0 1px 1px #0005)}
+.home{position:fixed;z-index:20;right:8px;top:8px;width:34px;height:34px;border-radius:5px;border:1px solid #ffffff48;background:#ffffff20;color:white;font-size:17px;cursor:pointer;opacity:.03;transition:.2s}
+.home:hover{transform:none;background:#ffffff35;opacity:1}.home small{position:absolute;right:0;top:60px;white-space:nowrap;font-size:10px;background:#10182bcc;padding:5px 8px;border-radius:8px;opacity:0;transition:.2s}.home:hover small{opacity:1}
+.taskbar{display:none;position:fixed;z-index:30;bottom:13px;left:50%;transform:translateX(-50%);height:58px;padding:7px 12px;display:flex;align-items:center;gap:9px;border:1px solid #ffffff38;border-radius:20px;background:#10182b99;backdrop-filter:blur(22px);box-shadow:0 12px 40px #0004}
 .task{width:42px;height:42px;border:0;border-radius:13px;background:transparent;font-size:23px;cursor:pointer;transition:.18s}.task:hover{background:#ffffff25;transform:translateY(-4px)}
-.clock{position:fixed;z-index:4;right:25px;bottom:27px;color:#f2f4ff;text-align:right;font-size:12px;text-shadow:0 2px 6px #0008}.clock strong{display:block;font-size:18px}
+.clock{display:none;position:fixed;z-index:4;right:25px;bottom:27px;color:#f2f4ff;text-align:right;font-size:12px;text-shadow:0 2px 6px #0008}.clock strong{display:block;font-size:18px}
 .window{position:absolute;z-index:12;left:50%;top:48%;transform:translate(-50%,-50%);width:min(540px,calc(100vw - 34px));min-height:270px;border:1px solid #ffffff42;border-radius:18px;background:#121c30ed;backdrop-filter:blur(22px);box-shadow:0 25px 90px #0008;overflow:hidden;animation:appear .22s ease-out}
 @keyframes appear{from{opacity:0;transform:translate(-50%,-47%) scale(.96)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
 .titlebar{height:48px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;background:#ffffff0b;border-bottom:1px solid #ffffff1b;font-size:13px;font-weight:700}
 .close{width:29px;height:29px;border:0;border-radius:9px;background:#ffffff16;color:white;font-size:18px;cursor:pointer}.close:hover{background:#ef626a}
 .window-content{padding:22px;color:#e8edff;font-size:14px;line-height:1.6}.window-content h2{margin:0 0 7px;font-size:22px}.window-content p{color:#bac5df}.note{width:100%;min-height:120px;resize:vertical;background:#0b1427;color:white;border:1px solid #ffffff24;border-radius:12px;padding:12px;font:inherit}
-.dog-runner{position:fixed;z-index:8;left:0;bottom:65px;width:150px;height:150px;animation:roam 31s ease-in-out infinite alternate;cursor:pointer;filter:drop-shadow(0 12px 10px #07101d77);user-select:none}
+.dog-runner{position:fixed;z-index:8;left:calc(100vw - 164px);bottom:12px;width:142px;height:142px;animation:roam 31s ease-in-out infinite alternate;cursor:pointer;filter:drop-shadow(0 12px 10px #07101d77);user-select:none}
 @keyframes roam{0%{transform:translateX(0)}100%{transform:translateX(calc(100vw - 160px))}}
 .dog{width:150px;height:150px;overflow:visible;transform-origin:50% 85%;animation:bob .42s ease-in-out infinite alternate}
 @keyframes bob{from{transform:translateY(0) rotate(-1deg)}to{transform:translateY(-5px) rotate(1deg)}}
@@ -37,24 +45,29 @@ body{background:radial-gradient(ellipse at 50% 20%,#546b9d 0%,#293e67 38%,#111c3
 .dog-runner.sit .dog{animation:sit .5s ease forwards}.dog-runner.sit .leg{animation:none}@keyframes sit{to{transform:translateY(12px) scale(.96)}}
 .dog-runner.jump .dog{animation:jump .55s ease}@keyframes jump{50%{transform:translateY(-65px) rotate(-9deg) scale(1.05)}}
 .bubble{position:absolute;bottom:130px;left:25px;min-width:130px;max-width:220px;padding:9px 12px;border:1px solid #ffffff38;border-radius:14px;background:#10182beF;color:white;font-size:12px;text-align:center;box-shadow:0 8px 25px #0004;opacity:0;transform:translateY(8px);transition:.2s;pointer-events:none}
-.bubble.show{opacity:1;transform:translateY(0)}.dog-hint{position:fixed;z-index:7;left:18px;bottom:16px;color:#ffffffa8;font-size:11px;text-shadow:0 2px 5px #0008}
+.bubble.show{opacity:1;transform:translateY(0)}.dog-hint{display:none}
 .toast{position:fixed;z-index:40;left:50%;top:20px;transform:translate(-50%,-12px);padding:10px 15px;border:1px solid #ffffff35;border-radius:12px;background:#111a2bed;color:white;font-size:12px;opacity:0;transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:600px){.desktop{padding:16px 12px 80px}.icons{grid-template-columns:72px}.dog-runner{width:120px;height:120px;bottom:65px}.dog{width:120px;height:120px}.dog-hint{display:none}.clock{right:13px;bottom:82px}.home{right:13px;top:13px}.brand{right:80px;top:29px;font-size:10px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:3s!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="wallpaper"></div>
+<div class="wallpaper"><div class="win-swirl"></div></div>
 <main class="desktop" id="desktop">
-  <div class="brand">MI ESCRITORIO ✦</div>
   <nav class="icons" aria-label="Iconos del escritorio">
-    <button class="desk-icon" data-app="pc"><span class="emoji">🖥️</span><span>Mi equipo</span></button>
-    <button class="desk-icon" data-app="browser"><span class="emoji">🌐</span><span>Internet</span></button>
-    <button class="desk-icon" data-app="notes"><span class="emoji">📝</span><span>Notas</span></button>
-    <button class="desk-icon" data-app="photos"><span class="emoji">🖼️</span><span>Fotos</span></button>
-    <button class="desk-icon" data-app="bin"><span class="emoji">🗑️</span><span>Papelera</span></button>
-  </nav>
-</main>
+<button class="desk-icon" data-app="bin"><span class="emoji">🗑️</span><span>Papelera de reciclaje</span></button>
+<button class="desk-icon" data-app="libre"><span class="emoji">📄</span><span>LibreOffice 26.8</span></button>
+<button class="desk-icon" data-app="libre21"><span class="emoji">📃</span><span>LibreOffice 21.7</span></button>
+<button class="desk-icon" data-app="ies"><span class="emoji">📁</span><span>IES Canarias</span></button>
+<button class="desk-icon" data-app="packet"><span class="emoji">📁</span><span>Packet tracer</span></button>
+<button class="desk-icon" data-app="caracoles"><span class="emoji">📁</span><span>ole ole los caracoles</span></button>
+<button class="desk-icon" data-app="dots"><span class="emoji">📃</span><span>........</span></button>
+<button class="desk-icon" data-app="info"><span class="emoji">📃</span><span>informacion de la pc</span></button>
+<button class="desk-icon" data-app="virtualbox"><span class="emoji">🔷</span><span>Oracle VirtualBox</span></button>
+<button class="desk-icon" data-app="chrome"><span class="emoji">🌐</span><span>Google Chrome</span></button>
+<button class="desk-icon" data-app="firefox"><span class="emoji">🦊</span><span>Firefox</span></button>
+<button class="desk-icon" data-app="tu-chrome"><span class="emoji">🌐</span><span>Tu Chrome - Chrome</span></button>
+</nav></main>
 <button class="home" id="home" aria-label="Cerrar todas las ventanas y volver al escritorio" title="Cerrar todo y volver al escritorio">🏠<small>Cerrar todo</small></button>
 <div class="dog-runner" id="dogRunner" role="button" tabindex="0" aria-label="Perrito interactivo. Pulsa para acariciarlo">
  <div class="bubble" id="bubble">¡Guau! 🐾</div>
@@ -99,7 +112,19 @@ const apps={
  browser:{icon:'🌐',title:'Internet',body:'<h2>Navegador</h2><p>Una ventana de ejemplo de tu escritorio virtual.</p><div style="padding:12px;border-radius:10px;background:#0a1428;border:1px solid #ffffff20">🔎 <span style="color:#9caecc">Buscar en la web...</span></div><p>Este navegador es una simulación local.</p>'},
  notes:{icon:'📝',title:'Notas',body:'<h2>Mis notas</h2><p>Escribe algo. Se queda en esta ventana mientras esté abierta.</p><textarea class="note" placeholder="Escribe aquí tus ideas..."></textarea>'},
  photos:{icon:'🖼️',title:'Fotos',body:'<h2>Galería</h2><p style="font-size:48px;text-align:center">🌅 🐶 🌈 🌴</p><p>Tu galería de ejemplo. ¡El perrito también quiere salir en una foto!</p>'},
- bin:{icon:'🗑️',title:'Papelera',body:'<h2>La papelera está vacía</h2><p>No hay nada que limpiar por aquí. ¡Todo en orden!</p>'}
+
+ bin:{icon:'🗑️',title:'Papelera de reciclaje',body:'<h2>La papelera está vacía</h2><p>No hay nada que limpiar por aquí. ¡Todo en orden!</p>'},
+ libre:{icon:'📄',title:'LibreOffice 26.8',body:'<h2>LibreOffice 26.8</h2><p>Acceso directo simulado en tu escritorio virtual.</p>'},
+ libre21:{icon:'📃',title:'LibreOffice 21.7',body:'<h2>LibreOffice 21.7</h2><p>Documento de ejemplo de tu escritorio.</p>'},
+ ies:{icon:'📁',title:'IES Canarias',body:'<h2>IES Canarias</h2><p>Carpeta virtual.</p>'},
+ packet:{icon:'📁',title:'Packet tracer',body:'<h2>Packet tracer</h2><p>Carpeta virtual.</p>'},
+ caracoles:{icon:'📁',title:'ole ole los caracoles',body:'<h2>ole ole los caracoles</h2><p>Carpeta virtual.</p>'},
+ dots:{icon:'📃',title:'........',body:'<h2>........</h2><p>Archivo virtual.</p>'},
+ info:{icon:'📃',title:'informacion de la pc',body:'<h2>informacion de la pc</h2><p>Archivo virtual.</p>'},
+ virtualbox:{icon:'🔷',title:'Oracle VirtualBox',body:'<h2>Oracle VirtualBox</h2><p>Acceso directo simulado.</p>'},
+ chrome:{icon:'🌐',title:'Google Chrome',body:'<h2>Google Chrome</h2><p>Acceso directo simulado.</p>'},
+ firefox:{icon:'🦊',title:'Firefox',body:'<h2>Firefox</h2><p>Acceso directo simulado.</p>'},
+ 'tu-chrome':{icon:'🌐',title:'Tu Chrome - Chrome',body:'<h2>Tu Chrome - Chrome</h2><p>Acceso directo simulado.</p>'}
 };
 let z=13;
 function openApp(id){const app=apps[id];if(!app)return;const existing=document.querySelector('[data-window="'+id+'"]');if(existing){existing.style.zIndex=++z;return}
